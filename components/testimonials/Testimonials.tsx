@@ -43,7 +43,7 @@ export default function Testimonials() {
                     <FaStar key={starIndex} />
                   ))}
                 </div>
-                <p className="mt-5 leading-8 text-muted">"{testimonial.text}"</p>
+                <p className="mt-5 leading-8 text-muted">&ldquo;{testimonial.text}&rdquo;</p>
               </article>
             )
           )}

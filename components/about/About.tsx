@@ -13,7 +13,7 @@ export default function About() {
         <div className="glass rounded-3xl p-8">
           <h3 className="font-poppins text-2xl font-bold">Professional Summary</h3>
           <p className="mt-5 leading-8 text-muted">
-            Hello! I'm Ayyappan M, an Information Technology graduate from Kerala, India, passionate about software development, Artificial Intelligence, and data-driven solutions. I enjoy building modern web applications and exploring new technologies that solve real-world problems.
+            Hello! I&apos;m Ayyappan M, an Information Technology graduate from Kerala, India, passionate about software development, Artificial Intelligence, and data-driven solutions. I enjoy building modern web applications and exploring new technologies that solve real-world problems.
 My technical skills include Python, Java, JavaScript, React.js, SQL, Flask, Power BI, Machine Learning, and AI technologies. I have developed projects in AI, web development, database management, and data analytics, strengthening both my technical and problem-solving abilities.
  I believe in continuous learning and enjoy taking on new challenges to improve my skills. My goal is to contribute to innovative projects, collaborate with talented teams, and grow as a Software Developer while creating impactful digital solutions.
           </p>
