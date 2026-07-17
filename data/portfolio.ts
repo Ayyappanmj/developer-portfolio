@@ -100,37 +100,110 @@ export const experiences = [
       "Collaborated on hands-on projects addressing real-world challenges, demonstrating initiative and technical problem-solving.",
       "Awarded an official Certificate of Appreciation (ID: µ2024032145) in recognition of dedication and contribution to the programme.",
     ],
-  },
+  }
 ];
 
+const newLocal = "/projects/rag.png";
 export const projects = [
   {
     title: "Next-Gen Edutech RAG-Based AI System",
     category: "AI/ML",
     description: "AI tools for automated question generation, summarization, and prediction using Retrieval-Augmented Generation (RAG) frameworks.",
-    image: "/projects/project-1.jpg",
+    image: newLocal,
     technologies: ["Python", "RAG", "NLP", "TensorFlow"],
     github: "https://github.com",
     demo: "https://example.com",
-  },
-  {
-    title: "Student Database Management System",
-    category: "Database",
-    description: "Robust relational databases for student data analysis and administrative reporting with advanced SQL features.",
-    image: "/projects/project-2.jpg",
-    technologies: ["SQL", "MySQL", "PostgreSQL"],
-    github: "https://github.com",
-    demo: "https://example.com",
-  },
-  {
-    title: "Sales Data Analysis",
-    category: "Analytics",
-    description: "Complex sales datasets analysis with interactive Power BI dashboards for data-driven decision-making.",
-    image: "/projects/project-3.jpg",
-    technologies: ["SQL", "MS Excel", "Power BI"],
-    github: "https://github.com",
-    demo: "https://example.com",
-  },
+  },{
+  title: "Sleep Detection Alarm System",
+  category: "Artificial Intelligence",
+  description:
+    "A real-time AI-powered drowsiness detection system that monitors eye movements using a webcam. Built with OpenCV and MediaPipe to calculate Eye Aspect Ratio (EAR) and trigger an alarm when prolonged eye closure is detected, helping prevent fatigue-related accidents.",
+  image: "/projects/sleepdetect.png",
+  technologies: [
+    "Python",
+    "OpenCV",
+    "MediaPipe",
+    "NumPy",
+    "Pygame"
+  ],
+  github: "https://github.com/jayesh-cmd/sleep-detect-alarm",
+  demo: "/projects/sleep-detection-demo.png",
+
+},{
+  title: "DoomScrolling Stop",
+  category: "AI / Computer Vision",
+  description:
+    "An AI-powered desktop application that monitors prolonged screen usage using MediaPipe and OpenCV. The system detects user presence through a webcam and provides timely break reminders to reduce excessive doomscrolling.",
+  image: "/projects/doomscrolling.png",
+  technologies: [
+    "Python",
+    "OpenCV",
+    "MediaPipe",
+    "NumPy"
+  ],
+  github: "",
+  demo: ""
+
+},{
+  title: "Realtime Chat Application",
+  category: "Full Stack Web Development",
+  description:
+    "A full-stack real-time chat application that enables instant messaging between users with secure authentication and live communication using Socket.IO. The application supports user registration, login, online/offline status, image sharing, responsive UI, and persistent chat history using MongoDB. It provides a modern messaging experience with real-time updates and secure backend APIs.",
+  image: "/projects/realtimechat.png",
+  technologies: [
+    "React.js",
+    "Vite",
+    "Tailwind CSS",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "Socket.IO",
+    "JWT Authentication",
+    "Axios",
+    "Cloudinary"
+  ],
+  github: "https://github.com/ayyappanmj/fullstack-chat-app",
+  demo: "https://your-demo-link.com"
+},{
+  title: "Smart Attendece System",
+  category: "AI / Computer Vision",
+  description:
+    "An AI-powered facial recognition attendance system that automatically detects and recognizes registered users through a webcam using OpenCV and the LBPH Face Recognizer. The system records attendance with date and time stamps in CSV format, providing an efficient and contactless attendance management solution.",
+  image: "/projects/smartattendece.png",
+  technologies: [
+    "Python",
+    "OpenCV",
+    "OpenCV Contrib",
+    "Tkinter",
+    "NumPy",
+    "Pillow"
+  ],
+  github: "https://github.com/ayyappanmj/smart-attendance-system",
+  demo: "https://your-demo-link.com"
+},{
+  title: "Smart Talent Match",
+  category: "AI / Machine Learning",
+  description:
+    "Smart Talent Match is an AI-powered platform that intelligently connects individuals with suitable projects and teams. It analyzes resumes, technical skills, GitHub repositories, and personal interests using NLP, machine learning, and graph-based algorithms to provide accurate project recommendations and efficient team formation. Built with a scalable microservice architecture and CI/CD pipeline, the platform ensures secure, reliable, and real-time collaboration.",
+  image: "/projects/smarttalentmatch.png",
+  technologies: [
+    "Python",
+    "React.js",
+    "FastAPI",
+    "Machine Learning",
+    "Natural Language Processing (NLP)",
+    "GitHub API",
+    "Graph Algorithms",
+    "MongoDB",
+    "Docker",
+    "CI/CD",
+    "Microservices"
+  ],
+  github: "https://github.com/ayyappanmj/smart-talent-match",
+  demo: "#"
+}
 ];
 
 export const services = [
